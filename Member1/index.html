@@ -1,0 +1,551 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>InteractUp | Your Voice. Your People. Your Next Big Opportunity.</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=JetBrains+Mono:wght@700&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--cream:#faf8f2;--sand:#f3f0e6;--line:#d4d0c5;--ink:#0b132b;--body:#45464d;--lime:#c8f542;--red:#ae3025;--coral:#ff6b5a;--blue:#334282;--lav:#a5b4fc;--mist:#eff0ff;--panel:#131a33}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Inter,system-ui,sans-serif;background:var(--cream);color:var(--body);font-size:16px;line-height:1.5}
+h1,h2,h3{font-family:'Space Grotesk',sans-serif;color:var(--ink);line-height:1.1;letter-spacing:-.02em}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer}
+.wrap{max-width:1232px;margin:0 auto;padding:0 24px}
+section{padding:112px 0}
+.eyebrow{display:block;font-size:12px;font-weight:600;letter-spacing:.6px;text-transform:uppercase;color:var(--blue);margin-bottom:12px}
+.h2{font-size:48px;letter-spacing:-1px}
+.lead{font-size:18px;line-height:28px}
+.btn{display:inline-flex;align-items:center;gap:10px;padding:16px 32px;border-radius:999px;font-weight:600;font-size:15px;background:var(--ink);color:var(--cream);border:1px solid transparent;transition:transform .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn.lime{background:var(--lime);color:var(--ink)}
+.btn.outline{background:transparent;border-color:var(--lav);color:var(--cream)}
+.btn.sm{padding:10px 20px;font-size:13px}
+.link{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:var(--ink);border-bottom:1px solid var(--line);padding-bottom:2px}
+.ph{position:relative;overflow:hidden;border-radius:32px;min-height:320px;display:flex;align-items:flex-end;padding:20px;background:linear-gradient(135deg,#334282 0%,#0b132b 60%,#1b2a52 100%)}
+.ph::after{content:"";position:absolute;inset:0;background:radial-gradient(circle at 70% 30%,rgba(200,245,66,.35),transparent 55%)}
+.ph span{position:relative;z-index:1;font-size:13px;color:var(--cream);background:rgba(11,19,43,.7);padding:6px 12px;border-radius:999px}
+
+/* header */
+header{position:sticky;top:0;z-index:10;background:var(--cream);border-bottom:1px solid var(--line)}
+.nav{height:80px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+.logo{display:flex;align-items:center;gap:10px;font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:18px;color:var(--ink);text-transform:uppercase;letter-spacing:-.02em}
+.logo i{width:36px;height:36px;border-radius:50%;background:var(--ink);color:var(--lime);display:grid;place-items:center;font-style:normal;font-size:16px}
+.menu{display:flex;gap:28px;font-size:13px;font-weight:600;color:var(--body)}
+.menu a:hover,.right a:hover{color:var(--ink)}
+.right{display:flex;align-items:center;gap:12px;font-size:13px;font-weight:600;color:var(--ink)}
+
+/* hero */
+.hero{padding-top:64px;padding-bottom:96px}
+.hero h1{font-size:64px;letter-spacing:-1.5px}
+.hero h1 span{text-decoration:underline;text-decoration-color:var(--coral);text-decoration-thickness:4px;text-underline-offset:8px}
+.hero .top{margin-bottom:36px}
+.hero-grid{display:grid;grid-template-columns:5fr 7fr;gap:56px;align-items:start}
+.hero-copy p{margin-bottom:32px}
+.cta{display:flex;flex-wrap:wrap;gap:24px;align-items:center;margin-bottom:40px}
+.facts{display:flex;flex-wrap:wrap;gap:14px;font-size:13px;font-weight:600;color:var(--ink);border-top:1px solid var(--line);padding-top:24px}
+.facts b{font-weight:600;color:var(--body);margin-right:2px}
+.figure figcaption{display:flex;justify-content:space-between;font-size:12px;margin-top:12px;letter-spacing:.4px}
+.figure figcaption b{color:var(--blue);text-transform:uppercase;letter-spacing:.6px;font-weight:600}
+
+/* stats */
+.stats{background:var(--sand);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:81px 0}
+.stats-head{display:grid;grid-template-columns:7fr 5fr;gap:32px;align-items:end;margin-bottom:56px}
+.stats-head p{font-size:16px}
+.stat-row{display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--line)}
+.stat{padding:24px 32px 24px 0;border-right:1px solid var(--line)}
+.stat+.stat{padding-left:32px}
+.stat:last-child{border-right:0}
+.stat b{display:block;font-family:'Space Grotesk',sans-serif;font-size:48px;letter-spacing:-1px;color:var(--ink);line-height:1.1}
+.stat:last-child b{color:var(--blue)}
+.stat small{font-size:16px}
+
+/* manifesto */
+.manifesto{display:grid;grid-template-columns:5fr 7fr;gap:48px;align-items:start}
+.pathways h2{font-size:48px;margin:20px 0 24px}
+.pathways p{font-size:18px;line-height:28px}
+.items{border-top:1px solid var(--line)}
+.item{display:flex;gap:32px;padding:40px 24px;border-bottom:1px solid var(--line)}
+.item .n{font-family:'Space Grotesk',sans-serif;font-weight:700;font-size:36px;letter-spacing:-.75px;min-width:56px;color:var(--blue)}
+.item:nth-child(1) .n{color:var(--red)}
+.item:nth-child(3) .n{color:var(--ink)}
+.item h3{font-size:28px;letter-spacing:-.4px;margin-bottom:8px}
+.item p{font-size:18px;line-height:28px}
+
+/* booth */
+.dark{background:var(--ink);color:var(--mist)}
+.dark h2,.dark h3{color:var(--cream)}
+.booth{display:grid;grid-template-columns:6fr 6fr;gap:64px;align-items:center}
+.pill{display:inline-block;border:1px solid var(--lav);color:var(--lav);border-radius:999px;padding:7px 17px;font-size:12px;font-weight:600;letter-spacing:.4px;margin-bottom:24px}
+.booth h2{font-size:48px;letter-spacing:-1px;margin-bottom:24px}
+.booth p{font-size:18px;line-height:28px;color:var(--mist);margin-bottom:24px}
+.perks{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:13px;font-weight:600;color:var(--lime);margin-bottom:32px}
+.booth-btns{display:flex;flex-wrap:wrap;gap:16px}
+.card{background:var(--panel);border:1px solid var(--blue);border-radius:32px;padding:33px}
+.card-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:24px}
+.mono{font-family:'JetBrains Mono',monospace}
+.card-top .lbl{font-size:14px;color:var(--lav);font-weight:700}
+.card-top .clock{font-size:28px;font-weight:700;color:var(--lime)}
+.topic{background:var(--ink);border:1px solid var(--blue);border-radius:24px;padding:25px;margin-bottom:24px}
+.topic small{display:block;font-size:12px;font-weight:600;letter-spacing:.4px;text-transform:uppercase;color:var(--lav);margin-bottom:8px}
+.topic p{font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:22px;line-height:28px;color:var(--cream);margin:0}
+.wave{display:flex;align-items:center;justify-content:space-between;height:64px;padding:0 8px;margin-bottom:24px}
+.wave i{width:8px;border-radius:999px;background:var(--lime)}
+.wave i:nth-child(4n+2){background:var(--coral)}
+.wave i:nth-child(3n){background:var(--lav)}
+.score{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;border-top:1px solid var(--blue);padding-top:17px}
+.score small{display:block;font-size:12px;letter-spacing:.4px;color:var(--mist)}
+.score b{font-size:18px;color:var(--cream)}
+.score b.g{color:var(--lime)}
+.score b.l{color:var(--lav)}
+
+/* initiatives */
+.init-head{display:flex;justify-content:space-between;align-items:flex-end;gap:32px;margin-bottom:40px}
+.init-head p{font-size:18px;margin-top:12px}
+.tabs{display:flex;flex-wrap:wrap;gap:8px;border-bottom:1px solid var(--line);padding-bottom:17px;margin-bottom:40px}
+.tab{background:var(--sand);border:1px solid var(--line);color:var(--body);border-radius:999px;padding:11px 21px;font-size:13px;font-weight:600}
+.tab.on{background:var(--ink);border-color:var(--ink);color:var(--cream)}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.init{background:#fff;border:1px solid var(--line);border-radius:24px;padding:25px;display:flex;flex-direction:column;gap:20px;min-height:200px}
+.init.hide{display:none}
+.init .meta{display:flex;justify-content:space-between;font-size:12px;letter-spacing:.6px;text-transform:uppercase;font-weight:600}
+.init .meta em{font-style:normal;color:var(--blue)}
+.init .meta span{font-family:'JetBrains Mono',monospace;color:var(--body);letter-spacing:.4px}
+.init h3{font-size:22px;letter-spacing:-.25px;margin-bottom:8px}
+.init p{font-size:16px;line-height:24px}
+.init .link{margin-top:auto;align-self:flex-start}
+.init.feat{background:var(--sand)}
+.init.tone{background:var(--mist);border-color:var(--mist)}
+.init.dk{background:var(--ink);border-color:var(--ink)}
+.init.dk h3{color:var(--cream)}
+.init.dk p{color:var(--mist)}
+
+/* live projects */
+.projects{background:var(--sand);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.proj-grid{display:grid;grid-template-columns:5fr 7fr;gap:56px;align-items:start}
+.proj-grid h2{font-size:48px;letter-spacing:-1px;margin:12px 0 20px}
+.proj-grid p{font-size:18px;line-height:28px;margin-bottom:32px}
+.proj-list{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--line);border-left:1px solid var(--line)}
+.proj-list div{padding:28px;border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.proj-list h3{font-size:22px;letter-spacing:-.25px;margin-bottom:6px}
+.proj-list p{font-size:16px;line-height:24px;margin:0}
+
+/* competitions */
+.comp{display:grid;grid-template-columns:5fr 7fr;gap:56px;align-items:center}
+.comp h2{font-size:48px;letter-spacing:-1px;margin:12px 0 20px}
+.comp>div:first-child>p{font-size:18px;line-height:28px;margin-bottom:32px}
+.comp-list{border-top:1px solid var(--line)}
+.comp-list div{display:grid;grid-template-columns:48px 1fr;gap:12px;padding:20px 0;border-bottom:1px solid var(--line)}
+.comp-list b{font-family:'JetBrains Mono',monospace;font-size:14px;color:var(--red)}
+.comp-list h3{font-size:22px;margin-bottom:4px}
+.comp-list p{font-size:16px}
+
+/* campus + global */
+.split2{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.split2 h2{font-size:48px;letter-spacing:-1px;margin:12px 0 20px}
+.split2 p{font-size:18px;line-height:28px;margin-bottom:24px}
+.ticks{list-style:none;border-top:1px solid var(--line);margin-bottom:32px}
+.ticks li{padding:16px 0 16px 18px;border-bottom:1px solid var(--line);position:relative;font-size:15px}
+.ticks li::before{content:"";position:absolute;left:0;top:24px;width:8px;height:8px;border-radius:50%;background:var(--lime);box-shadow:0 0 0 1px var(--ink)}
+.ticks b{color:var(--ink)}
+.campus{background:var(--sand);border-top:1px solid var(--line)}
+.global{padding-top:0}
+.global .ph{min-height:420px}
+
+/* startups */
+.startup{background:var(--ink);color:var(--mist)}
+.startup .split2 h2{color:var(--cream)}
+.startup .rows{border-top:1px solid var(--blue)}
+.startup .row{display:flex;justify-content:space-between;gap:24px;padding:24px 0;border-bottom:1px solid var(--blue)}
+.startup .row h3{color:var(--cream);font-size:22px;margin-bottom:4px}
+.startup .row p{font-size:16px;color:var(--mist)}
+.startup .row i{font-style:normal;color:var(--lime);font-size:18px}
+
+/* faq */
+.faq-grid{display:grid;grid-template-columns:4fr 8fr;gap:48px;align-items:start}
+.faq-grid h2{font-size:48px;letter-spacing:-1px;margin:12px 0 0}
+.acc{border-top:1px solid var(--line)}
+.acc details{border-bottom:1px solid var(--line);padding:24px 0}
+.acc summary{list-style:none;display:flex;align-items:center;gap:16px;cursor:pointer;font-family:'Space Grotesk',sans-serif;font-weight:600;font-size:22px;color:var(--ink)}
+.acc summary::-webkit-details-marker{display:none}
+.acc summary .n{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--blue)}
+.acc summary::after{content:"+";margin-left:auto;font-size:26px;color:var(--body);transition:transform .2s}
+.acc details[open] summary::after{transform:rotate(45deg)}
+.acc details p{margin-top:16px;padding-left:36px;font-size:16px;line-height:24px}
+
+/* final cta */
+.final{background:var(--ink);text-align:center;padding:128px 0}
+.final .badge{display:inline-block;background:var(--lime);color:var(--ink);font-size:12px;font-weight:600;letter-spacing:.4px;border-radius:999px;padding:6px 16px;margin-bottom:24px}
+.final h2{color:var(--cream);font-size:64px;letter-spacing:-1.5px;margin-bottom:24px}
+.final p{color:var(--mist);font-size:18px;line-height:28px;max-width:738px;margin:0 auto 40px}
+.final .btn{background:var(--lime);color:var(--ink)}
+
+/* footer */
+footer{background:var(--cream);padding:48px 0 40px;border-top:1px solid var(--line)}
+.foot-nav{display:flex;flex-wrap:wrap;gap:20px 28px;font-size:13px;font-weight:600;color:var(--body);margin:32px 0 40px}
+.foot-bottom{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px;border-top:1px solid var(--line);padding-top:24px;font-size:13px}
+
+/* responsive */
+@media (max-width:960px){
+  .menu{display:none}
+  .hero h1,.final h2{font-size:44px}
+  .h2,.booth h2,.pathways h2,.proj-grid h2,.comp h2,.split2 h2,.faq-grid h2{font-size:36px}
+  .hero-grid,.manifesto,.proj-grid,.comp,.split2,.faq-grid,.booth,.stats-head{grid-template-columns:1fr;gap:40px}
+  .stat-row{grid-template-columns:1fr 1fr}
+  .stat{border-bottom:1px solid var(--line)}
+  .grid3{grid-template-columns:1fr 1fr}
+  section{padding:72px 0}
+}
+@media (max-width:620px){
+  .grid3,.proj-list,.stat-row{grid-template-columns:1fr}
+  .hero h1,.final h2{font-size:34px;letter-spacing:-1px}
+  .stat{padding-left:0!important;border-right:0}
+  .init-head{flex-direction:column;align-items:flex-start}
+  .item{flex-direction:column;gap:12px}
+  .score{grid-template-columns:1fr 1fr 1fr}
+}
+/* auth (added for Supabase login/registration; uses existing palette) */
+[hidden]{display:none!important}
+.user-box{display:flex;align-items:center;gap:12px;font-size:13px;color:var(--body)}
+.user-box b{font-family:'Space Grotesk',sans-serif;color:var(--ink);font-size:14px}
+.auth-backdrop{position:fixed;inset:0;background:rgba(11,19,43,.6);display:flex;align-items:center;justify-content:center;padding:24px;z-index:100}
+.auth-card{position:relative;width:100%;max-width:460px;background:var(--cream);border:1px solid var(--line);border-radius:32px;padding:40px}
+.auth-card h2{font-size:32px;letter-spacing:-.5px;margin-bottom:24px}
+.auth-card label{display:block;font-size:13px;font-weight:600;color:var(--ink);margin-bottom:16px}
+.auth-card input{display:block;width:100%;margin-top:6px;padding:14px 16px;border:1px solid var(--line);border-radius:12px;font:inherit;font-size:16px;background:#fff;color:var(--ink)}
+.auth-card .btn{width:100%;justify-content:center;margin-top:8px}
+.auth-card .btn:disabled{opacity:.6;cursor:wait}
+.auth-card .switch{display:block;background:none;border:0;color:var(--blue);font-size:13px;font-weight:600;margin:16px auto 0;padding:0}
+.auth-card .x{position:absolute;top:14px;right:20px;background:none;border:0;font-size:28px;color:var(--ink);line-height:1}
+.auth-msg{font-size:14px;margin-top:16px;min-height:20px}
+.auth-msg.err{color:var(--red)}
+.auth-msg.ok{color:var(--blue)}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap nav">
+    <a class="logo" href="#top"><i>&#9679;</i>InteractUp</a>
+    <nav class="menu">
+      <a href="#explore">Explore</a>
+      <a href="#initiatives">Our Initiatives</a>
+      <a href="#opportunities">Opportunities</a>
+      <a href="#campus">Campus Chapters</a>
+      <a href="#about">About Us</a>
+    </nav>
+    <div class="right">
+      <a href="#login" id="login-link">Login</a>
+      <a class="btn sm" href="#join" id="join-btn">Join the Community &rarr;</a>
+      <div class="user-box" id="user-box" hidden><span>Hi, <b id="user-name"></b></span><button class="btn sm" id="logout-btn" type="button">Log out</button></div>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+<section class="hero">
+  <div class="wrap">
+    <div class="top">
+      <span class="eyebrow" style="color:var(--red)">Free global speaking &amp; leadership community</span>
+      <h1>YOUR VOICE.<br>YOUR PEOPLE.<br><span>YOUR NEXT BIG OPPORTUNITY.</span></h1>
+    </div>
+    <div class="hero-grid">
+      <div class="hero-copy">
+        <p class="lead">A world of possibilities begins when you find the confidence to speak, the courage to connect, and the community to grow. InteractUp is a free global community where students, professionals and builders develop communication, leadership and real-world skills together.</p>
+        <div class="cta">
+          <a class="btn" href="#join">Find Your Circle &rarr;</a>
+          <a class="link" href="#explore">Explore What We Do</a>
+        </div>
+        <div class="facts"><span><b>6,000+</b> members</span><span>/</span><span><b>45+</b> campus chapters</span><span>/</span><span>One global community</span></div>
+      </div>
+      <figure class="figure">
+        <div class="ph" role="img" aria-label="Diverse students and young professionals engaged in a lively public speaking and debate circle"><span>Diverse students in a public speaking circle</span></div>
+        <figcaption><b>Global community</b><span>Speak with confidence. Connect across borders.</span></figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<section class="stats" style="padding:81px 0">
+  <div class="wrap">
+    <div class="stats-head">
+      <h2 class="h2">BIGGER THAN A COMMUNITY.<br>BUILT FOR GROWTH.</h2>
+      <p>Verified scale from a student-powered movement built for communication, leadership, and tangible career outcomes.</p>
+    </div>
+    <div class="stat-row">
+      <div class="stat"><b>6,000+</b><small>Community members</small></div>
+      <div class="stat"><b>45+</b><small>Campus chapters and reach</small></div>
+      <div class="stat"><b>13+</b><small>Specialized initiatives</small></div>
+      <div class="stat"><b>Global</b><small>International monthly meets</small></div>
+    </div>
+  </div>
+</section>
+
+<section id="about" style="padding-bottom:112px">
+  <div class="wrap manifesto">
+    <div class="items">
+      <div class="item"><span class="n">01</span><div><h3>Find your voice.</h3><p>Practice public speaking, debates, storytelling and fluency in a supportive environment.</p></div></div>
+      <div class="item"><span class="n">02</span><div><h3>Build your future.</h3><p>Discover professional networks, career readiness, internships and practical skills.</p></div></div>
+      <div class="item"><span class="n">03</span><div><h3>Turn ideas into action.</h3><p>Participate in live projects, research, leadership and startup initiatives.</p></div></div>
+    </div>
+    <div class="pathways">
+      <span class="eyebrow">Three pathways</span>
+      <h2>MORE THAN LEARNING. A PLACE TO BECOME.</h2>
+      <p>Whether you are overcoming stage fear, preparing for corporate leadership, or building your first venture, every pathway meets you where you are.</p>
+    </div>
+  </div>
+</section>
+
+<section class="dark" id="explore">
+  <div class="wrap booth">
+    <div>
+      <span class="pill">Interactive Practice</span>
+      <h2>30 SECONDS. ONE TOPIC.<br>A MORE CONFIDENT YOU.</h2>
+      <p>What if you could start becoming a better speaker right now? Step into the free 30-Second Speaker Booth. Get a spontaneous topic, speak for 30 seconds and receive a speaking diagnostic scorecard.</p>
+      <div class="perks"><span>&#10038; Spontaneous topics</span><span>&middot;</span><span>&#9836; Vocal waveform</span><span>&middot;</span><span>&#10003; Speaking feedback</span></div>
+      <div class="booth-btns">
+        <button class="btn lime" id="start">Try the Speaker Booth &rarr;</button>
+        <button class="btn outline" id="topic">New Topic</button>
+      </div>
+    </div>
+    <div class="card">
+      <div class="card-top"><span class="lbl mono">BOOTH // LIVE PROMPT</span><span class="clock mono" id="clock">00:30</span></div>
+      <div class="topic">
+        <small>Spontaneous Topic</small>
+        <p id="prompt">&ldquo;Should university degrees focus more on live industry execution than classroom exams?&rdquo;</p>
+      </div>
+      <div class="wave" id="wave" aria-hidden="true"></div>
+      <div class="score">
+        <div><small>Clarity</small><b class="mono">8.8 / 10</b></div>
+        <div><small>Pacing</small><b class="mono g">138 WPM</b></div>
+        <div><small>Confidence</small><b class="mono l">Strong</b></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="initiatives" style="padding-bottom:112px">
+  <div class="wrap">
+    <div class="init-head">
+      <div>
+        <span class="eyebrow">13+ specialized initiatives</span>
+        <h2 class="h2">ONE COMMUNITY.<br>COUNTLESS WAYS TO GROW.</h2>
+        <p>Whatever your ambition, there&rsquo;s a space to explore it.</p>
+      </div>
+      <a class="link" href="#initiatives">Explore All Initiatives &rarr;</a>
+    </div>
+    <div class="tabs" role="tablist">
+      <button class="tab on" data-f="all">All (13)</button>
+      <button class="tab" data-f="Soft Skills">Soft Skills</button>
+      <button class="tab" data-f="Careers">Careers</button>
+      <button class="tab" data-f="Execution">Execution</button>
+      <button class="tab" data-f="Community">Community</button>
+    </div>
+    <div class="grid3" id="grid"></div>
+  </div>
+</section>
+
+<section class="projects" id="opportunities">
+  <div class="wrap proj-grid">
+    <div>
+      <span class="eyebrow">Real-world execution</span>
+      <h2>TAKE YOUR LEARNING BEYOND THE CLASSROOM.</h2>
+      <p>Get involved in structured projects that connect student talent with real-world execution.</p>
+      <a class="btn" href="#opportunities">Explore Live Projects &rarr;</a>
+    </div>
+    <div class="proj-list">
+      <div><h3>Mystery Audit</h3><p>Evaluate customer experiences.</p></div>
+      <div><h3>Fixed Asset Audit</h3><p>Verify and reconcile physical assets.</p></div>
+      <div><h3>Stock Audit</h3><p>Support inventory verification.</p></div>
+      <div><h3>Market &amp; Youth Research</h3><p>Gather consumer insights.</p></div>
+      <div><h3>Campus Activation</h3><p>Drive outreach and awareness.</p></div>
+      <div><h3>Corporate Collaborations</h3><p>Participate in competitions and collaborative projects.</p></div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap comp">
+    <div>
+      <span class="eyebrow">Competitions &amp; stages</span>
+      <h2>DON&rsquo;T JUST WATCH. TAKE THE STAGE.</h2>
+      <p>Find your next opportunity to compete, express your ideas and connect with ambitious people.</p>
+      <div class="comp-list">
+        <div><b>01</b><div><h3>Public Speaking Showcases</h3><p>Open stage rounds with peer &amp; mentor feedback.</p></div></div>
+        <div><b>02</b><div><h3>Impromptu &amp; Extempore</h3><p>Think on your feet in timed speaking challenges.</p></div></div>
+        <div><b>03</b><div><h3>Structured Debates</h3><p>Sharpen critical thinking and persuasive argument.</p></div></div>
+        <div><b>04</b><div><h3>Community Events</h3><p>Explore Event Gallery &amp; live announcements.</p></div></div>
+      </div>
+    </div>
+    <div class="ph" role="img" aria-label="Young speaker holding a microphone on stage in front of an engaged student audience" style="min-height:560px"><span>Speaker on stage with a student audience</span></div>
+  </div>
+</section>
+
+<section class="campus" id="campus">
+  <div class="wrap split2">
+    <div>
+      <span class="eyebrow">For colleges &amp; brands</span>
+      <h2>BRING THE POWER OF INTERACTUP TO YOUR CAMPUS.</h2>
+      <p>Build an official InteractUp College Chapter and unlock a wider ecosystem of student development.</p>
+      <ul class="ticks">
+        <li><b>Chapter launch support</b> &mdash; onboarding, toolkits and a faculty lead.</li>
+        <li><b>Shared programming</b> &mdash; speaking, debate and career tracks for your students.</li>
+      </ul>
+      <div style="display:flex;gap:16px;flex-wrap:wrap"><a class="btn" href="#campus">Start a Chapter &rarr;</a><a class="link" href="#campus">Partner With Us</a></div>
+    </div>
+    <div class="ph" role="img" aria-label="College students collaborating around a table on a sunlit university campus" style="min-height:460px"><span>College students on a sunlit campus</span></div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap split2">
+    <div class="ph" role="img" aria-label="Young professionals and international students in a lively group conversation" style="min-height:460px"><span>International students in conversation</span></div>
+    <div>
+      <span class="eyebrow">Connect circles &amp; international meets</span>
+      <h2>YOU DON&rsquo;T HAVE TO GROW ALONE.</h2>
+      <p>Find people who share your curiosity, challenge your thinking and celebrate your progress. Connect Circles, professional communities and monthly international meets bring people together across disciplines and borders.</p>
+      <ul class="ticks">
+        <li>Connect Circles for peer support</li>
+        <li>Professional communities by industry</li>
+        <li>Monthly international meets</li>
+        <li>Mentor-led cohorts</li>
+      </ul>
+      <a class="link" href="#initiatives">Explore Connect Circles &rarr;</a>
+    </div>
+  </div>
+</section>
+
+<section class="startup" style="padding:64px 0">
+  <div class="wrap split2" style="align-items:start">
+    <div>
+      <span class="eyebrow" style="color:var(--lav)">Builder ecosystem</span>
+      <h2>DON&rsquo;T WAIT FOR OPPORTUNITIES. BUILD SOMETHING.</h2>
+      <p>Connect with founders, explore business ideas, learn from industry leaders and discover startup ecosystems through InteractUp&rsquo;s builder initiatives.</p>
+      <a class="btn lime" href="#initiatives">Join Builder Initiatives &rarr;</a>
+    </div>
+    <div class="rows">
+      <div class="row"><div><h3>Founder Circles</h3><p>Meet builders at the idea stage.</p></div><i>&rarr;</i></div>
+      <div class="row"><div><h3>Pitch Practice</h3><p>Refine your story with live feedback.</p></div><i>&rarr;</i></div>
+      <div class="row"><div><h3>Startup Ecosystem Visits</h3><p>Explore local and global startup hubs.</p></div><i>&rarr;</i></div>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--sand);border-top:1px solid var(--line)">
+  <div class="wrap faq-grid">
+    <div>
+      <span class="eyebrow">FAQ</span>
+      <h2>Everything you need to know before joining.</h2>
+    </div>
+    <div class="acc">
+      <details open><summary><span class="n">01</span>Is InteractUp free?</summary><p>Yes. InteractUp offers free community participation, including its Speaker Booth, weekly fluency batches and speaking activities.</p></details>
+      <details><summary><span class="n">02</span>Can I join from outside India?</summary><p>Yes. InteractUp is a global community, with members across countries and monthly international meets.</p></details>
+      <details><summary><span class="n">03</span>How can InteractUp help me overcome stage fear?</summary><p>Through low-pressure practice: the Speaker Booth, impromptu rounds and peer-and-mentor feedback in a supportive environment.</p></details>
+      <details><summary><span class="n">04</span>Can my college or company partner with InteractUp?</summary><p>Yes. Colleges can launch an official College Chapter, and brands can sponsor or collaborate on competitions and projects.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="final" id="join">
+  <div class="wrap">
+    <span class="badge">6,000+ Members &middot; Free Forever</span>
+    <h2>YOUR NEXT CHAPTER STARTS<br>WITH ONE CONNECTION.</h2>
+    <p>Find your voice. Meet your people. Discover what you&rsquo;re capable of. Join a community that believes growth happens when people learn, speak and build together.</p>
+    <a class="btn" href="#join">Join InteractUp Today &rarr;</a>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <a class="logo" href="#top"><i>&#9679;</i>InteractUp</a>
+    <nav class="foot-nav">
+      <a href="#explore">Explore</a><a href="#initiatives">Initiatives</a><a href="#opportunities">Opportunities</a><a href="#campus">Campus Chapters</a><a href="#about">About</a><a href="#join">Join</a><a href="#login">Login</a><a href="#contact">Contact</a>
+    </nav>
+    <div class="foot-bottom"><span>&copy; 2026 InteractUp. A free global community.</span><span>Privacy &middot; Terms</span></div>
+  </div>
+</footer>
+
+<script>
+/* Initiatives: 13 cards with category filter */
+const initiatives = [
+  ["Community","Core Student Community","Learn, compete and prepare for opportunities."],
+  ["Careers","InteractUp Professionals","Connect across industries and career paths."],
+  ["Soft Skills","Fluency & Weekend Sessions","Improve fluency and interpersonal skills."],
+  ["Careers","Mind Nutrients","Explore AI, finance, valuations and strategy."],
+  ["Execution","Live Projects","Experience audits, research and corporate assignments."],
+  ["Careers","InspireTalk","Learn from industry leaders and founders."],
+  ["Soft Skills","Theatre Group","Develop expression, storytelling and stage presence."],
+  ["Careers","LinkedIn Personal Branding","Strengthen your professional presence."],
+  ["Execution","Blueprint Syndicate","Design and test business ideas."],
+  ["Execution","Start-Up Group","Explore startup ecosystems and pitching opportunities."],
+  ["Community","Connect Circle","Build meaningful friendships and supportive networks."],
+  ["Community","InteractUp Social","Participate in grassroots social initiatives."],
+  ["Community","InteractUp International","Connect through global youth conferences."]
+];
+const grid = document.getElementById('grid');
+const tone = {"Community":"","Careers":"tone","Soft Skills":"feat","Execution":"dk"};
+grid.innerHTML = initiatives.map(([cat,title,desc],i)=>`
+  <article class="init ${tone[cat]}" data-cat="${cat}">
+    <div class="meta"><em>${cat}</em><span>${String(i+1).padStart(2,'0')}</span></div>
+    <div><h3>${title}</h3><p>${desc}</p></div>
+    <a class="link" href="#initiatives">Explore initiative &rarr;</a>
+  </article>`).join('');
+
+document.querySelectorAll('.tab').forEach(btn=>btn.addEventListener('click',()=>{
+  document.querySelectorAll('.tab').forEach(b=>b.classList.toggle('on',b===btn));
+  const f = btn.dataset.f;
+  document.querySelectorAll('.init').forEach(c=>c.classList.toggle('hide', f!=='all' && c.dataset.cat!==f));
+}));
+
+/* Speaker booth: waveform, topics, countdown */
+const topics = [
+  "Should university degrees focus more on live industry execution than classroom exams?",
+  "Is social media doing more good than harm for young leaders?",
+  "Should every student learn to pitch an idea before graduating?",
+  "Can failure be the best teacher in a career?"
+];
+const wave = document.getElementById('wave');
+const heights = [24,44,32,56,40,64,28,48,36,56,24,44,32,48,20];
+wave.innerHTML = heights.map(h=>`<i style="height:${h}px"></i>`).join('');
+
+let t = 30, timer = null, ti = 0;
+const clock = document.getElementById('clock');
+document.getElementById('start').addEventListener('click',()=>{
+  clearInterval(timer); t = 30; clock.textContent = '00:30';
+  timer = setInterval(()=>{
+    t--; clock.textContent = '00:' + String(Math.max(t,0)).padStart(2,'0');
+    if(t<=0) clearInterval(timer);
+  },1000);
+});
+document.getElementById('topic').addEventListener('click',()=>{
+  ti = (ti+1) % topics.length;
+  document.getElementById('prompt').textContent = '\u201C' + topics[ti] + '\u201D';
+});
+</script>
+<div class="auth-backdrop" id="auth-modal" hidden>
+  <div class="auth-card" role="dialog" aria-modal="true" aria-labelledby="auth-title">
+    <button class="x" id="auth-close" type="button" aria-label="Close">&times;</button>
+    <h2 id="auth-title">Log in to InteractUp</h2>
+    <form id="auth-form">
+      <label id="auth-name-row" hidden>Full name<input id="auth-fullname" type="text" maxlength="80" autocomplete="name"></label>
+      <label>Email<input id="auth-email" type="email" required autocomplete="email"></label>
+      <label>Password<input id="auth-password" type="password" required minlength="8" autocomplete="current-password"></label>
+      <button class="btn" id="auth-submit" type="submit">Log in &rarr;</button>
+    </form>
+    <div class="auth-msg" id="auth-msg" role="status"></div>
+    <button class="switch" id="auth-switch" type="button">New here? Create an account</button>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="js/supabase.js"></script>
+<script src="js/auth.js"></script>
+</body>
+</html>
